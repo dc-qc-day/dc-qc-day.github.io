@@ -19,18 +19,26 @@ Open <http://localhost:8000>. Stop the server with `Ctrl+C`.
 | `index.html` | Workshop overview, keynote, committees, dates, location, schedule, contact email, and registration |
 | `assets/styles.css` | Colors, typography, spacing, and responsive layout |
 | `assets/site.js` | Mobile navigation and program filters |
-| `assets/logo.png` | Full event logo with wordmark, available for event materials |
-| `assets/logo-mark.png` | Compact event emblem, used in the header and browser icon |
+| `assets/logo.png` | Full-resolution event emblem, available for event materials |
+| `assets/logo-mark.png` | Website copy of the emblem, used in the header |
+| `assets/favicon.svg` | Original minimalist icon, used only in browser tabs |
+| `assets/academic-building-one.webp` | Venue photo beside the workshop introduction |
 
 CSS colors and the main layout values are grouped under `:root` at the beginning of `styles.css`. Each major section in `index.html` has a descriptive comment.
 
+The palette uses deep navy (`#20344a`) for text and primary buttons, warm ivory (`#faf8f3`) for the page, pale blue-gray (`#edf1f4`) for panels, and muted gold (`#b58b45`) for small accents. Gold text uses darker or lighter variants to maintain contrast on light or navy backgrounds. The browser theme color and favicon use the same palette.
+
 ### Event logo
 
-The event logo combines the DC monogram, Capitol dome, and a gold orbit. All three nodes use the same warm gold; they do not represent individual universities. Both PNG assets have transparent backgrounds. Original generated concepts are kept locally under `generated_images/`, which is excluded from git; the website uses the final copies in `assets/`.
+The event logo uses the original Capitol dome inside two crossed gold orbits, with a compact horizontal layout and no letter monogram. All three nodes use the same warm gold; they do not represent individual universities. Both PNG assets have transparent backgrounds. Original generated concepts are kept locally under `generated_images/`, which is excluded from git; the website uses the final copies in `assets/`.
 
-### Confirm the date and venue
+### Update event details
 
-The website explicitly marks January 12 or 13, 2027, and Virginia Tech IAC in Alexandria as proposed. When details are final, update the hero details, the location section, and any related metadata in the `<head>` of `index.html`.
+The confirmed venue is Virginia Tech Academic Building One (AB1) in Alexandria, Virginia. The date is still January 12 or 13, 2027, to be confirmed; room information remains to be announced. When details are final, update the hero details, the location section, and any related metadata in the `<head>` of `index.html`.
+
+### Venue photograph
+
+The exterior photograph was supplied by the organizer and shows Academic Building One at sunset beneath a blue and pink sky. The original WebP image is saved locally as `assets/academic-building-one.webp` at 2048 × 1519 pixels and is displayed at its full aspect ratio. The photo appears beside the introduction on desktop and below it on smaller screens. No photographer credit was supplied; add one to the caption if available.
 
 ### Update the keynote and committees
 
