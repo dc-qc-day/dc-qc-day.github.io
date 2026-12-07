@@ -16,23 +16,31 @@ Open <http://localhost:8000>. Stop the server with `Ctrl+C`.
 
 | File | What to change |
 | --- | --- |
-| `index.html` | Workshop text, dates, location, schedule, organizers, contact email, and registration |
+| `index.html` | Workshop overview, keynote, committees, dates, location, schedule, contact email, and registration |
 | `assets/styles.css` | Colors, typography, spacing, and responsive layout |
 | `assets/site.js` | Mobile navigation and program filters |
-| `assets/quantum-connections.svg` | Decorative hero illustration |
-| `assets/favicon.svg` | Browser icon |
+| `assets/logo.png` | Full event logo with wordmark, available for event materials |
+| `assets/logo-mark.png` | Compact event emblem, used in the header and browser icon |
 
 CSS colors and the main layout values are grouped under `:root` at the beginning of `styles.css`. Each major section in `index.html` has a descriptive comment.
+
+### Event logo
+
+The event logo combines the DC monogram, Capitol dome, and a gold orbit. All three nodes use the same warm gold; they do not represent individual universities. Both PNG assets have transparent backgrounds. Original generated concepts are kept locally under `generated_images/`, which is excluded from git; the website uses the final copies in `assets/`.
 
 ### Confirm the date and venue
 
 The website explicitly marks January 12 or 13, 2027, and Virginia Tech IAC in Alexandria as proposed. When details are final, update the hero details, the location section, and any related metadata in the `<head>` of `index.html`.
 
+### Update the keynote and committees
+
+The keynote appears only in the program schedule, in the row with `id="keynote"`. Update that row when the speaker, talk title, or time is confirmed. The committee sections have `id="advisory"` and `id="organizers"` and use text lists with names and affiliations, without photos.
+
 ### Update the program
 
 Each schedule entry is an `<li class="program-row">` in `index.html`. Keep `data-session="morning"` or `data-session="afternoon"` on every row so the filters continue working. Update both the visible time and the corresponding `<time datetime="…">` value. All times are Eastern Time.
 
-The public draft preserves the planning document's times and session types. It leaves speaker names and talk titles unannounced until confirmations are available. The confirmed founding organizing committee is listed; potential advisors, keynote candidates, and possible industry participants are not announced.
+The public draft follows the planning document's times and uses speaker names where provided. TBD short-talk slots are labeled “Short talk,” and talk titles remain to be announced. The keynote is listed in the program table alongside the other sessions. The confirmed scientific advisory committee and founding organizing committee are listed. Keynote candidates and possible industry participants are not announced.
 
 ### Open registration
 
@@ -62,4 +70,4 @@ See [GitHub's publishing-source documentation](https://docs.github.com/en/pages/
 - Responsive layout with a mobile menu and program filters.
 - Semantic sections, visible keyboard focus, a skip link, and reduced-motion support.
 - The complete program stays visible when JavaScript is disabled.
-- All illustration, icon, styles, and scripts are hosted here; there are no third-party fonts, image hosts, or analytics.
+- All icons, styles, and scripts are hosted here; there are no third-party fonts, image hosts, or analytics.
