@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="640" viewBox="0 0 600 640" fill="none">
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" stroke="#a7c6b3" stroke-opacity=".10"/></pattern>
+    <linearGradient id="orbit" x1="95" y1="115" x2="475" y2="530" gradientUnits="userSpaceOnUse"><stop stop-color="#e6eacb"/><stop offset="1" stop-color="#e6eacb" stop-opacity=".24"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#92ad82" stop-opacity=".18"/><stop offset="1" stop-color="#92ad82" stop-opacity="0"/></radialGradient>
+  </defs>
+  <path fill="#193e35" d="M0 0h600v640H0z"/>
+  <path fill="url(#grid)" d="M0 0h600v640H0z"/>
+  <circle cx="300" cy="300" r="270" fill="url(#glow)"/>
+  <g stroke="#b9ceac" stroke-opacity=".22"><circle cx="300" cy="310" r="215"/><circle cx="300" cy="310" r="154"/><path d="M300 58v504M48 310h504" stroke-dasharray="3 8"/></g>
+  <g stroke="url(#orbit)" stroke-width="1.6"><ellipse cx="300" cy="310" rx="213" ry="92" transform="rotate(-42 300 310)"/><ellipse cx="300" cy="310" rx="213" ry="92" transform="rotate(42 300 310)"/><ellipse cx="300" cy="310" rx="87" ry="214"/></g>
+  <g stroke="#cfdfbb" stroke-opacity=".36" stroke-width="1.3"><path d="M162 160H102V119M445 180h59v-49M438 465h65v44M158 455H94v-41"/></g>
+  <g fill="#e6eacb"><circle cx="102" cy="119" r="3"/><circle cx="504" cy="131" r="3"/><circle cx="503" cy="509" r="3"/><circle cx="94" cy="414" r="3"/><circle cx="276" cy="99" r="5"/><circle cx="119" cy="355" r="5"/><circle cx="476" cy="355" r="5"/><circle cx="325" cy="520" r="5"/></g>
+  <g fill="#f5b57d"><circle cx="163" cy="162" r="9"/><circle cx="443" cy="180" r="9"/><circle cx="438" cy="463" r="9"/><circle cx="159" cy="455" r="9"/></g>
+  <circle cx="300" cy="310" r="42" fill="#193e35" stroke="#dce5c7" stroke-width="1.5"/>
+  <circle cx="300" cy="310" r="29" fill="#e6eacb"/>
+  <path d="M288 310h24m-12-12v24" stroke="#193e35" stroke-width="1.8"/>
+  <g fill="#e6eacb" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="1.8"><text x="35" y="43">DC / QC / 2027</text><text x="35" y="594">MANY PERSPECTIVES.</text><text x="35" y="612">SHARED POSSIBILITIES.</text><text x="445" y="594">01 DAY</text><text x="445" y="612">TO CONNECT</text></g>
+  <g stroke="#e6eacb" stroke-opacity=".5"><path d="M548 32v18m-9-9h18M548 582v18m-9-9h18"/></g>
+</svg>
