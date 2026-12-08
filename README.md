@@ -34,7 +34,7 @@ The event logo uses the original Capitol dome inside two crossed gold orbits, wi
 
 ### Update event details
 
-The confirmed venue is Virginia Tech Academic Building One (AB1) in Alexandria, Virginia. The date is still January 12 or 13, 2027, to be confirmed; room information remains to be announced. When details are final, update the hero details, the location section, and any related metadata in the `<head>` of `index.html`.
+The workshop is on Wednesday, January 13, 2027, at the Boeing Auditorium in Virginia Tech’s Academic Building One (AB1) in Alexandria, Virginia. Keep the event details, location, registration section, and page metadata in `index.html` consistent with the registration form.
 
 ### Venue photograph
 
