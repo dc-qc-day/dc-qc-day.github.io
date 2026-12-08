@@ -34,7 +34,7 @@ The event logo uses the original Capitol dome inside two crossed gold orbits, wi
 
 ### Update event details
 
-The workshop is on Wednesday, January 13, 2027, at the Boeing Auditorium in Virginia Tech’s Academic Building One (AB1) in Alexandria, Virginia. Keep the event details, location, registration section, and page metadata in `index.html` consistent with the registration form.
+The workshop is on Wednesday, January 13, 2027, at the Boeing Auditorium in Virginia Tech’s Academic Building One (AB1), 3625 Potomac Ave, Alexandria, VA 22305. The Location section shows this address, a Google Maps link (on both the venue arrow and the “Open in Google Maps” link), and a note that the building is next to the Potomac Yard–VT Metro station. Keep the event details, location, registration section, and page metadata in `index.html` consistent with the registration form.
 
 ### Venue photograph
 
