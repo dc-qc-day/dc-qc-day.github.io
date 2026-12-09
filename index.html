@@ -13,7 +13,7 @@
     <meta name="twitter:card" content="summary">
     <link rel="canonical" href="https://dc-qc-day.github.io/">
     <link rel="icon" href="assets/favicon.svg?v=navy-gold" type="image/svg+xml">
-    <link rel="stylesheet" href="assets/styles.css?v=navy-gold">
+    <link rel="stylesheet" href="assets/styles.css?v=venue-registration">
     <script src="assets/site.js" defer></script>
   </head>
   <body>
@@ -28,7 +28,7 @@
         <button class="menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false" hidden><span>Menu</span><span class="menu-icon" aria-hidden="true"></span></button>
         <nav class="site-nav" id="site-nav" aria-label="Main navigation">
           <a href="#about">Overview</a><a href="#committees">Committees</a><a href="#program">Program</a><a href="#location">Location</a>
-          <a class="nav-register" href="#registration">Registration <span aria-hidden="true">↗</span></a>
+          <a class="nav-register" href="https://forms.gle/97mrGkTNQX95SK3W7">Registration <span aria-hidden="true">↗</span></a>
         </nav>
       </div>
     </header>
@@ -55,7 +55,7 @@
         <dl class="event-details">
           <div><dt>Date</dt><dd><time datetime="2027-01-13">Wednesday, January 13, 2027</time></dd></div>
           <div><dt>Location</dt><dd>Boeing Auditorium<span class="detail-note">Academic Building One · Alexandria, Virginia</span></dd></div>
-          <div><dt>Format</dt><dd>One day, in person<span class="detail-note">Research talks and discussion</span></dd></div>
+          <div><dt>Format</dt><dd>In person<span class="detail-note">Free registration</span></dd></div>
         </dl>
       </section>
       <!-- Confirmed committees: edit names and affiliations in these lists -->
@@ -81,7 +81,7 @@
           </section>
         </div>
         <p class="research-areas"><strong>Research areas:</strong> Algorithms, complexity, software, systems, architecture, and fault tolerance.</p>
-        <p class="participation-note">Researchers, postdocs, and students from other institutions and industry are also welcome. Work in progress is welcome; there are no formal proceedings.</p>
+        <p class="participation-note">Researchers, postdocs, and students from other institutions and industry are also welcome. Accepting research posters. Work in progress is welcome.</p>
       </section>
       <!-- Draft program: keep the session attribute on each row for filtering -->
       <section class="program-section section" id="program" aria-labelledby="program-title">
@@ -95,36 +95,37 @@
           <p class="sr-only" id="program-filter-status" role="status" aria-live="polite"></p>
           <ol class="program-list" aria-describedby="program-notice">
             <li class="program-row" data-session="morning"><p class="program-time"><time datetime="08:50">8:50</time> – <time datetime="09:00">9:00 am</time></p><div class="program-description"><h3>Opening remarks</h3><p>Welcome to DC Quantum Computing Day</p></div><span class="session-type">Welcome</span></li>
-            <li class="program-row" data-session="morning"><p class="program-time"><time datetime="09:00">9:00</time> – <time datetime="09:45">9:45 am</time></p><div class="program-description"><h3>Weiwen Jiang</h3><p>Talk title to be announced</p></div><span class="session-type">Talk</span></li>
-            <li class="program-row" data-session="morning"><p class="program-time"><time datetime="09:45">9:45</time> – <time datetime="10:30">10:30 am</time></p><div class="program-description"><h3>Jiaqi Leng</h3><p>Talk title to be announced</p></div><span class="session-type">Talk</span></li>
+            <li class="program-row" data-session="morning"><p class="program-time"><time datetime="09:00">9:00</time> – <time datetime="09:45">9:45 am</time></p><div class="program-description"><h3>Weiwen Jiang <span class="speaker-affiliation">(GMU)</span></h3><p>Talk title to be announced</p></div><span class="session-type">Talk</span></li>
+            <li class="program-row" data-session="morning"><p class="program-time"><time datetime="09:45">9:45</time> – <time datetime="10:30">10:30 am</time></p><div class="program-description"><h3>Jiaqi Leng <span class="speaker-affiliation">(VT)</span></h3><p>Talk title to be announced</p></div><span class="session-type">Talk</span></li>
             <li class="program-row program-break" data-session="morning"><p class="program-time"><time datetime="10:30">10:30</time> – <time datetime="11:00">11:00 am</time></p><div class="program-description"><h3>Coffee &amp; conversation</h3></div><span class="session-type">Break</span></li>
-            <li class="program-row" data-session="morning"><p class="program-time"><time datetime="11:00">11:00</time> – <time datetime="11:50">11:50 am</time></p><div class="program-description"><h3>Carl Miller</h3><p>Talk title to be announced</p></div><span class="session-type">Talk</span></li>
+            <li class="program-row" data-session="morning"><p class="program-time"><time datetime="11:00">11:00</time> – <time datetime="11:50">11:50 am</time></p><div class="program-description"><h3>Carl Miller <span class="speaker-affiliation">(UMD &amp; NIST)</span></h3><p>Talk title to be announced</p></div><span class="session-type">Talk</span></li>
             <li class="program-row" data-session="morning"><p class="program-time"><time datetime="11:50">11:50 am</time> – <time datetime="12:10">12:10 pm</time></p><div class="program-description"><h3>Short talk</h3><p>Speaker and title to be announced</p></div><span class="session-type">Talk</span></li>
             <li class="program-row" data-session="afternoon"><p class="program-time"><time datetime="12:10">12:10</time> – <time datetime="12:30">12:30 pm</time></p><div class="program-description"><h3>Short talk</h3><p>Speaker and title to be announced</p></div><span class="session-type">Talk</span></li>
-            <li class="program-row program-break" data-session="afternoon"><p class="program-time"><time datetime="12:30">12:30</time> – <time datetime="14:00">2:00 pm</time></p><div class="program-description"><h3>Lunch &amp; coffee</h3></div><span class="session-type">Break</span></li>
-            <li class="program-row" data-session="afternoon"><p class="program-time"><time datetime="14:00">2:00</time> – <time datetime="14:50">2:50 pm</time></p><div class="program-description"><h3>Andrew Childs</h3><p>Talk title to be announced</p></div><span class="session-type">Talk</span></li>
+            <li class="program-row program-break" data-session="afternoon"><p class="program-time"><time datetime="12:30">12:30</time> – <time datetime="14:00">2:00 pm</time></p><div class="program-description"><h3>Lunch</h3><p>Food &amp; coffee will be provided</p></div><span class="session-type">Break</span></li>
+            <li class="program-row" data-session="afternoon"><p class="program-time"><time datetime="14:00">2:00</time> – <time datetime="14:50">2:50 pm</time></p><div class="program-description"><h3>Andrew Childs <span class="speaker-affiliation">(UMD)</span></h3><p>Talk title to be announced</p></div><span class="session-type">Talk</span></li>
             <li class="program-row" data-session="afternoon"><p class="program-time"><time datetime="14:50">2:50</time> – <time datetime="15:10">3:10 pm</time></p><div class="program-description"><h3>Short talk</h3><p>Speaker and title to be announced</p></div><span class="session-type">Talk</span></li>
             <li class="program-row" data-session="afternoon"><p class="program-time"><time datetime="15:10">3:10</time> – <time datetime="15:30">3:30 pm</time></p><div class="program-description"><h3>Short talk</h3><p>Speaker and title to be announced</p></div><span class="session-type">Talk</span></li>
             <li class="program-row program-break" data-session="afternoon"><p class="program-time"><time datetime="15:30">3:30</time> – <time datetime="16:00">4:00 pm</time></p><div class="program-description"><h3>Coffee &amp; conversation</h3></div><span class="session-type">Break</span></li>
             <li class="program-row" id="keynote" data-session="afternoon"><p class="program-time"><time datetime="16:00">4:00</time> – <time datetime="17:00">5:00 pm</time></p><div class="program-description"><h3>Keynote</h3><p>Speaker and title to be announced</p></div><span class="session-type">Keynote</span></li>
+            <li class="program-row" data-session="afternoon"><p class="program-time"><time datetime="17:00">5:00</time> – <time datetime="18:30">6:30 pm</time></p><div class="program-description"><h3>Student poster session</h3><p>Light refreshments will be provided</p></div><span class="session-type">Posters</span></li>
           </ol>
         </div>
       </section>
       <!-- Workshop venue -->
       <section class="section container" id="location" aria-labelledby="location-title">
         <div class="location-card">
-          <div class="location-copy"><h2 id="location-title">Location</h2><p>The workshop meets in the Boeing Auditorium on <time datetime="2027-01-13">Wednesday, January 13, 2027</time>.</p></div>
-          <div class="venue-details"><span class="venue-icon" aria-hidden="true">↗</span><span class="venue-label">Venue</span><h3>Boeing Auditorium</h3><p>Academic Building One (AB1)<br>Virginia Tech · Alexandria, Virginia</p></div>
+          <div class="location-copy"><h2 id="location-title">Location</h2><p>The workshop meets in the Boeing Auditorium on <time datetime="2027-01-13">Wednesday, January 13, 2027</time>.</p><a class="map-link" href="https://maps.app.goo.gl/7Eda2zkAaX3Gji7o7">View on Google Maps <span aria-hidden="true">↗</span></a></div>
+          <div class="venue-details"><span class="venue-label">Venue</span><h3>Boeing Auditorium</h3><p>Academic Building One (AB1)<br>Virginia Tech</p><address class="venue-address">3625 Potomac Avenue<br>Alexandria, VA 22305</address></div>
         </div>
       </section>
-      <!-- Registration: replace the status and add the real form link when ready -->
+      <!-- Registration: keep this form link and the header registration link consistent -->
       <section class="registration-section container" id="registration" aria-labelledby="registration-title">
         <div class="registration-card">
-          <div><h2 id="registration-title">Registration</h2><p>Join us in person on <time datetime="2027-01-13">January 13, 2027</time>, at the Boeing Auditorium.</p></div>
-          <div class="registration-actions"><p class="registration-status"><span aria-hidden="true"></span> Registration opening soon</p><a class="button button-light" href="mailto:jiaqil@vt.edu">Contact the organizers <span aria-hidden="true">↗</span></a><p class="registration-note">Registration details will be posted here.</p></div>
+          <div><h2 id="registration-title">Registration</h2><p>Join us in person on <time datetime="2027-01-13">January 13, 2027</time>, at the Boeing Auditorium. Registration is free.</p></div>
+          <div class="registration-actions"><p class="registration-status"><span aria-hidden="true"></span> Registration open</p><a class="button button-light" href="https://forms.gle/97mrGkTNQX95SK3W7">Register for the workshop <span aria-hidden="true">↗</span></a><p class="registration-note">For questions, <a href="mailto:jiaqil@vt.edu">contact the organizers</a>.</p></div>
         </div>
       </section>
     </main>
-    <footer class="site-footer container"><div><a class="footer-name" href="#">DC Quantum Computing Day</a><p>One-day workshop / 2027</p></div><div class="footer-meta"><a href="mailto:jiaqil@vt.edu">Contact</a><a href="#main">Back to top <span aria-hidden="true">↑</span></a></div></footer>
+    <footer class="site-footer container"><div><a class="footer-name" href="#">DC Quantum Computing Day</a></div><div class="footer-meta"><a href="mailto:jiaqil@vt.edu">Contact</a><a href="#main">Back to top <span aria-hidden="true">↑</span></a></div></footer>
   </body>
 </html>

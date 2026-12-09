@@ -34,7 +34,7 @@ The event logo uses the original Capitol dome inside two crossed gold orbits, wi
 
 ### Update event details
 
-The workshop is on Wednesday, January 13, 2027, at the Boeing Auditorium in Virginia Tech’s Academic Building One (AB1) in Alexandria, Virginia. Keep the event details, location, registration section, and page metadata in `index.html` consistent with the registration form.
+The workshop is on Wednesday, January 13, 2027, at the Boeing Auditorium in Virginia Tech’s Academic Building One (AB1), 3625 Potomac Avenue, Alexandria, VA 22305. The location section includes the street address and a Google Maps link. Keep the event details, location, registration section, and page metadata in `index.html` consistent with the registration form. Registration is free, and research posters and work in progress are welcome.
 
 ### Venue photograph
 
@@ -48,22 +48,11 @@ The keynote appears only in the program schedule, in the row with `id="keynote"`
 
 Each schedule entry is an `<li class="program-row">` in `index.html`. Keep `data-session="morning"` or `data-session="afternoon"` on every row so the filters continue working. Update both the visible time and the corresponding `<time datetime="…">` value. All times are Eastern Time.
 
-The public draft follows the planning document's times and uses speaker names where provided. TBD short-talk slots are labeled “Short talk,” and talk titles remain to be announced. The keynote is listed in the program table alongside the other sessions. The confirmed scientific advisory committee and founding organizing committee are listed. Keynote candidates and possible industry participants are not announced.
+The public draft follows the planning document's times and uses speaker names with affiliations where provided. Affiliations appear in parentheses immediately after each speaker's name. TBD short-talk slots are labeled “Short talk,” and talk titles remain to be announced. The keynote is listed in the program table alongside the other sessions. The confirmed scientific advisory committee and founding organizing committee are listed. Keynote candidates and possible industry participants are not announced.
 
-### Open registration
+### Registration
 
-In the section with `id="registration"`:
-
-1. Replace “Registration opening soon” with the deadline or instructions.
-2. Add a link to the actual registration form, using the existing button style:
-
-   ```html
-   <a class="button button-light" href="YOUR_REGISTRATION_FORM_URL">Register for the workshop <span aria-hidden="true">↗</span></a>
-   ```
-
-3. Keep the organizers' contact link available for questions.
-
-The site does not collect registrations itself. The current contact address is `jiaqil@vt.edu`.
+The header's Registration link and the registration section's “Register for the workshop” button both open [the Google registration form](https://forms.gle/97mrGkTNQX95SK3W7). Keep both links consistent when changing the form URL. Registration is marked open and free. The site does not collect registrations itself. The organizers' contact address, `jiaqil@vt.edu`, remains available for questions.
 
 ## Publish with GitHub Pages
 
