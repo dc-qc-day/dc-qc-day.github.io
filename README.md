@@ -48,7 +48,7 @@ The keynote appears only in the program schedule, in the row with `id="keynote"`
 
 Each schedule entry is an `<li class="program-row">` in `index.html`. Keep `data-session="morning"` or `data-session="afternoon"` on every row so the filters continue working. Update both the visible time and the corresponding `<time datetime="…">` value. All times are Eastern Time.
 
-The public draft follows the planning document's times and uses speaker names with affiliations where provided. Affiliations appear in parentheses immediately after each speaker's name. TBD short-talk slots are labeled “Short talk,” and talk titles remain to be announced. The keynote is listed in the program table alongside the other sessions. The confirmed scientific advisory committee and founding organizing committee are listed. Keynote candidates and possible industry participants are not announced.
+The public draft follows the planning document's revised daytime schedule and uses speaker names with affiliations where provided. Affiliations appear in parentheses immediately after each speaker's name. There are six 15-minute short-talk slots, labeled “Short talk,” and talk titles remain to be announced. Coffee breaks are at 10:30–11:00 am, 12:00–12:15 pm, 3:00–3:15 pm, and 3:45–4:00 pm; lunch is 12:45–2:00 pm. The keynote is 4:00–5:00 pm, followed by the separately confirmed student poster session at 5:00–6:30 pm with light refreshments. The confirmed scientific advisory committee and founding organizing committee are listed. Keynote candidates and possible industry participants are not announced.
 
 ### Registration
 
