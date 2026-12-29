@@ -182,14 +182,15 @@
                   <summary class="talk-summary">
                     <h3 class="talk-heading">
                       <span class="talk-heading-line">
-                        <span class="talk-title talk-title-pending">Talk title to be announced</span>
+                        <span class="talk-title">Programming Many Quantum Processors as One: Software Foundations for Distributed Quantum Computing</span>
                         <span class="abstract-toggle">Abstract<span class="abstract-icon" aria-hidden="true"></span></span>
                       </span>
                       <span class="talk-speaker">Le Chang <span class="speaker-affiliation">(UMD)</span></span>
                     </h3>
                   </summary>
                   <div class="talk-abstract">
-                    <p>Abstract to be announced.</p>
+                    <p>Distributed quantum computing links many quantum processors through a quantum network, so that together they act as one larger quantum computer. Ideally, we would program them as one machine. Today, however, each operation across processors must be written as a protocol of local operations and classical messages, which is easy to get wrong.</p>
+                    <p>In this talk, I will present software foundations that help close this gap. To check a distributed program against the sequential program it came from, we developed DisQ, a formal model of distributed quantum programs. To prove the protocols themselves correct, we developed LocQHL, a program logic with an automated verifier for annotated programs, and applied it to protocols such as teleportation and entanglement distillation. A verified compiler then carries these guarantees down to the programs that run on network nodes. Finally, I will introduce Quantum Shared Memory (QSM), a programming model that gives a program a single quantum memory across all processors, while the runtime decides where qubits live and how processors communicate. Together, these tools are steps toward distributed quantum programs that are both easy to write and provably correct.</p>
                   </div>
                 </details>
               </div><span class="session-type">Talk</span></li>
